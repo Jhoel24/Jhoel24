@@ -1,30 +1,60 @@
-# Hola, soy Kenneth Moreno 👋
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2A44,100:0E7C9E&height=200&section=header&text=Kenneth%20Moreno&fontSize=50&fontColor=ffffff&desc=Desarrollador%20Full-Stack%20%C2%B7%20Integraciones%2C%20Cloud%20e%20IA&descSize=18&descAlignY=68&animation=fadeIn" alt="Kenneth Moreno" />
+</p>
 
-**Desarrollador Full-Stack** · Node.js · React · PHP/Laravel · Python · AWS · IA  
-📍 Guatemala · Trabajo remoto
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&lines=Construyo+aplicaciones+web+de+punta+a+punta+%F0%9F%9A%80;APIs+%C2%B7+Integraciones+%C2%B7+Cloud+%E2%98%81%EF%B8%8F;Desarrollo+con+agentes+de+IA+%F0%9F%A4%96" alt="Typing SVG" />
+</p>
 
-Construyo y opero aplicaciones web en producción de punta a punta: desde la necesidad del negocio hasta el despliegue, el monitoreo y el soporte. Me gusta escribir código claro, hacer cambios reversibles y tomar decisiones con datos.
+<p align="center">
+  <a href="https://www.linkedin.com/in/kenneth-moreno-291620219/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://penzati.com"><img src="https://img.shields.io/badge/Penzati.com-0E7C9E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Penzati" /></a>
+  <img src="https://img.shields.io/badge/Guatemala-Remoto-22D3EE?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Guatemala · Remoto" />
+</p>
+
+---
+
+## 👨‍💻 Sobre mí
+
+- 🔭 Construyo y opero **aplicaciones web en producción** de punta a punta: de la necesidad del negocio al despliegue, el monitoreo y el soporte.
+- ⚙️ Me especializo en **APIs, integraciones con servicios de terceros y servicios serverless en AWS**.
+- 🤖 Desarrollo con **agentes de IA** (Claude Code, Cursor) y construyo **servidores MCP** para que la IA consulte sistemas de forma segura.
+- 🌱 Aprendiendo ahora: **Docker · NestJS · Vue/Nuxt · RAG y embeddings**.
+- 💬 Me gusta el código claro, los cambios reversibles y las decisiones con datos.
 
 ## 🛠️ Tecnologías
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,ts,js,php,laravel,python,aws,mysql,postgres,mongodb,redis,git,linux&perline=15" alt="Tecnologías" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,react,nextjs,ts,js,php,laravel,python&theme=dark" alt="Lenguajes y frameworks" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,mysql,postgres,mongodb,redis,elasticsearch,git,linux&theme=dark" alt="Datos y cloud" />
 </p>
 
-- **Backend y APIs:** Node.js, PHP (Laravel), Python, APIs REST e integraciones con servicios de terceros
-- **Frontend:** React, Next.js, TypeScript, React Native
-- **Datos y búsqueda:** MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch
-- **Cloud y DevOps:** AWS (Lambda, API Gateway, S3), serverless con SAM, CI/CD con Jenkins
-- **IA aplicada:** desarrollo con agentes de IA (Claude Code, Cursor), servidores MCP e integración de LLMs
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor" />
+  <img src="https://img.shields.io/badge/MCP-servers-6E56CF?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" alt="AWS Lambda" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React Native" />
+</p>
 
 ## 🚀 Proyecto destacado
 
-**[Penzati](https://penzati.com)**: plataforma de invitaciones digitales con confirmación de asistencia. Los invitados confirman desde un link, sin app ni cuenta, y el anfitrión ve las respuestas en un panel con lista descargable y QR. Diseños mobile-first.
+<table>
+  <tr>
+    <td>
+      <h3>💌 <a href="https://penzati.com">Penzati</a></h3>
+      Plataforma de <b>invitaciones digitales</b> con confirmación de asistencia (RSVP). Los invitados confirman desde un link, sin app ni cuenta, y el anfitrión ve las respuestas en un panel con lista descargable y QR. Diseños <b>mobile-first</b>.
+    </td>
+  </tr>
+</table>
 
-## 📚 Aprendiendo ahora
+## 📊 Actividad
 
-Docker · NestJS · Vue/Nuxt · RAG y embeddings
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Jhoel24&theme=tokyonight&hide_border=true&locale=es" alt="Racha de contribuciones" />
+</p>
 
-## 📫 Contacto
-
-[LinkedIn](https://www.linkedin.com/in/kenneth-moreno-291620219/) · [penzati.com](https://penzati.com)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7C9E,100:0F2A44&height=110&section=footer" alt="footer" />
+</p>
